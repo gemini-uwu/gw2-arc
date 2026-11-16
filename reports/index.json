@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261115-201109-cn9b",
+      "title": "Grimaldi",
+      "commanders": [
+        "Grimaldi"
+      ],
+      "guild": {
+        "id": "597E8889-A6C3-4BF5-9643-6A044231961C",
+        "name": "Blood Pact",
+        "tag": "BP"
+      },
+      "dateStart": "2026-11-16T01:11:09.000Z",
+      "dateEnd": "2026-11-16T02:12:09.623Z",
+      "dateLabel": "15/11/2026, 20:11:09 - 15/11/2026, 21:12:09",
+      "url": "https://gemini-uwu.github.io/gw2-arc/?report=20261115-201109-cn9b",
+      "publishedBy": "gemini-uwu",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 22,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 38,
+        "avgEnemySize": 55
+      }
+    },
+    {
       "id": "20261114-193733-pxwi",
       "title": "Grimaldi",
       "commanders": [
