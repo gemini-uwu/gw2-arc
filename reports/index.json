@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261116-202243-h7i8",
+      "title": "Waifu Enjoyer",
+      "commanders": [
+        "Waifu Enjoyer"
+      ],
+      "guild": {
+        "id": "A3FF612D-ACBE-EB11-81AB-8CD3CF4E85AB",
+        "name": "Celestial Omen",
+        "tag": "CO"
+      },
+      "dateStart": "2026-11-17T01:22:43.000Z",
+      "dateEnd": "2026-11-17T02:25:17.770Z",
+      "dateLabel": "16/11/2026, 20:22:43 - 16/11/2026, 21:25:17",
+      "url": "https://gemini-uwu.github.io/gw2-arc/?report=20261116-202243-h7i8",
+      "publishedBy": "gemini-uwu",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 15,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 32,
+        "avgEnemySize": 43
+      }
+    },
+    {
       "id": "20261115-201109-cn9b",
       "title": "Grimaldi",
       "commanders": [
