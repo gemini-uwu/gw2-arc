@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261117-200037-2ck0",
+      "title": "Bald Predator",
+      "commanders": [
+        "Bald Predator"
+      ],
+      "guild": {
+        "id": "597E8889-A6C3-4BF5-9643-6A044231961C",
+        "name": "Blood Pact",
+        "tag": "BP"
+      },
+      "dateStart": "2026-11-18T01:00:37.000Z",
+      "dateEnd": "2026-11-18T02:07:42.404Z",
+      "dateLabel": "17/11/2026, 20:00:37 - 17/11/2026, 21:07:42",
+      "url": "https://gemini-uwu.github.io/gw2-arc/?report=20261117-200037-2ck0",
+      "publishedBy": "gemini-uwu",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 13,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 2,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 33,
+        "avgEnemySize": 57
+      }
+    },
+    {
       "id": "20261116-202243-h7i8",
       "title": "Waifu Enjoyer",
       "commanders": [
