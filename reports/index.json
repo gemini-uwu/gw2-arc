@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.37.0"
+    "version": "3.37.1"
   },
   "entries": [
+    {
+      "id": "20261231-220014-64j6",
+      "title": "Sêxy Riddle",
+      "commanders": [
+        "Sêxy Riddle"
+      ],
+      "guild": {
+        "id": "BBC7CDF4-0241-E611-80D4-E4115BDFF975",
+        "name": "World Elite",
+        "tag": "WE"
+      },
+      "dateStart": "2027-01-01T03:00:14.000Z",
+      "dateEnd": "2027-01-01T03:33:00.474Z",
+      "dateLabel": "31/12/2026, 22:00:14 - 31/12/2026, 22:33:00",
+      "url": "https://gemini-uwu.github.io/gw2-arc/?report=20261231-220014-64j6",
+      "publishedBy": "gemini-uwu",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 8,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 19,
+        "avgEnemySize": 54
+      }
+    },
     {
       "id": "20261228-230700-9nu6",
       "title": "Baron Burr",
